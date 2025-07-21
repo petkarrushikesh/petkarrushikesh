@@ -5,7 +5,8 @@
 - 💡 Always ready to learn something new
 - - 😄 Pronouns: [Rushi]
  
-  - Portfolio - https://portfolio-rushikesh-petkar.web.app/
+  - Portfolio  - https://petkarrushikesh.github.io/rushikesh_portfolio/
+  - - https://portfolio-rushikesh-petkar.web.app/
 
 ## Skills
 
