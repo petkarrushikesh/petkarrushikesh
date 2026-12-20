@@ -1,32 +1,29 @@
-- 👋 Hi, I’m @petkarrushikesh
-- 🌱 I’m currently learning Flutter
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me rushikeshpetkar40@gmail.com
-- 💡 Always ready to learn something new
-- - 😄 Pronouns: [Rushi]
- 
-  - Portfolio  - https://petkarrushikesh.github.io/rushikesh_portfolio/
-  - - https://portfolio-rushikesh-petkar.web.app/
+# Hi, I'm Rushikesh Petkar
+
+**Flutter Developer** with 1 year of experience building and shipping production mobile apps. I have published **6+ apps on the Google Play Store** and work end-to-end — from UI and state management to API integration, payments, and Play Console releases.
+
+- **Current role:** Android Developer (Flutter) at Pixelstat eSolutions Pvt. Ltd.
+- **Open to:** Flutter / mobile roles — remote (India and international) and relocation within India
+- **Portfolio:** https://petkarrushikesh.github.io/rushikesh_portfolio/
+- **LinkedIn:** https://www.linkedin.com/in/rushikesh-petkar-a043bb239
+- **Email:** rushikeshpetkar40@gmail.com
 
 ## Skills
 
-- [flutter]
-- [python]
-- [firebase]
+- **Mobile:** Flutter, Dart, GetX (state management), push notifications
+- **Backend & services:** Firebase, REST APIs, Django, FastAPI
+- **Payments & release:** Razorpay integration, Google Play Store deployment
 
-## Projects
+## Production apps (Google Play Store)
 
--https://github.com/petkarrushikesh/to_do_app_task1
-this is simple to-do list app
+- **ERMS (InfiERMS)** — supporting 100+ daily active users, Firebase-backed: https://play.google.com/store/apps/details?id=com.pixelstat.erms
+- **EDA Wallet:** https://play.google.com/store/apps/details?id=com.pixelstat.edawallet
+- **LearningEcke** — with Razorpay payments: https://play.google.com/store/apps/details?id=com.pixelstat.learningeckeapp
 
--https://github.com/petkarrushikesh/quote_app
-this is a quote app 
+## Selected GitHub projects
 
-
-🚀 Connect with me:
-[![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedIn.com/in/rushikesh-petkar-a043bb239)
-[![Twitter](https://img.shields.io/badge/Twitter-YourTwitter-blue)](https://twitter.com/RUSHIKESHPETK14)
+- [flutter_ui_screen](https://github.com/petkarrushikesh/flutter_ui_screen) — Flutter UI screens with dummy API integration
+- [to_do_app_task1](https://github.com/petkarrushikesh/to_do_app_task1) — a simple to-do list app
+- [quote_app](https://github.com/petkarrushikesh/quote_app) — a quote app
 
 I'm always open to collaborations and new opportunities. Feel free to reach out!
-
-![visitors](https://visitor-badge.glitch.me/badge?page_id=YourUsername.YourUsername)
