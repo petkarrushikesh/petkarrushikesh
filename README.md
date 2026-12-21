@@ -19,6 +19,9 @@
 - **ERMS (InfiERMS)** — supporting 100+ daily active users, Firebase-backed: https://play.google.com/store/apps/details?id=com.pixelstat.erms
 - **EDA Wallet:** https://play.google.com/store/apps/details?id=com.pixelstat.edawallet
 - **LearningEcke** — with Razorpay payments: https://play.google.com/store/apps/details?id=com.pixelstat.learningeckeapp
+- **ABMCM:** https://play.google.com/store/apps/details?id=com.pixelstat.abmcm
+- **epo:** https://play.google.com/store/apps/details?id=com.pixelstat.epo
+- **Nirmata Sangh:** https://play.google.com/store/apps/details?id=com.pixelstat.nirmata
 
 ## Selected GitHub projects
 
