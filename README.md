@@ -29,4 +29,8 @@
 - [to_do_app_task1](https://github.com/petkarrushikesh/to_do_app_task1) — a simple to-do list app
 - [quote_app](https://github.com/petkarrushikesh/quote_app) — a quote app
 
+## Flutter notes
+
+- [GetX: Obx vs GetBuilder](docs/getx-obx-vs-getbuilder.md) — when each one rebuilds, with a controller example
+
 I'm always open to collaborations and new opportunities. Feel free to reach out!
