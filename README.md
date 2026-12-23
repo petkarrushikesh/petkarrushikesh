@@ -33,4 +33,8 @@
 
 - [GetX: Obx vs GetBuilder](docs/getx-obx-vs-getbuilder.md) — when each one rebuilds, with a controller example
 
+## Dart practice
+
+- [Frequency count with a hash map](examples/dart/frequency_count.dart) — O(n) counting and most-frequent value, with self-checks
+
 I'm always open to collaborations and new opportunities. Feel free to reach out!
