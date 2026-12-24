@@ -36,5 +36,6 @@
 ## Dart practice
 
 - [Frequency count with a hash map](examples/dart/frequency_count.dart) — O(n) counting and most-frequent value, with self-checks
+- [REST API model + error handling](examples/dart/rest_api_example.dart) — typed fromJson/toJson model, HTTP/parse/network failures, self-checks
 
 I'm always open to collaborations and new opportunities. Feel free to reach out!
