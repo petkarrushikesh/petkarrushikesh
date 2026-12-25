@@ -2,7 +2,7 @@
 
 **Flutter Developer** with 1 year of experience building and shipping production mobile apps. I have published **6+ apps on the Google Play Store** and work end-to-end — from UI and state management to API integration, payments, and Play Console releases.
 
-- **Current role:** Android Developer (Flutter) at Pixelstat eSolutions Pvt. Ltd.
+- **Most recent role:** Android Developer (Flutter) at Pixelstat eSolutions Pvt. Ltd. — currently open to new Flutter roles
 - **Open to:** Flutter / mobile roles — remote (India and international) and relocation within India
 - **Portfolio:** https://petkarrushikesh.github.io/rushikesh_portfolio/
 - **LinkedIn:** https://www.linkedin.com/in/rushikesh-petkar-a043bb239
@@ -32,6 +32,7 @@
 ## Flutter notes
 
 - [GetX: Obx vs GetBuilder](docs/getx-obx-vs-getbuilder.md) — when each one rebuilds, with a controller example
+- [Firebase Auth + Firestore](docs/firebase-auth-firestore.md) — auth-state routing, error-code handling, typed reads, security-rules basics
 
 ## Dart practice
 
