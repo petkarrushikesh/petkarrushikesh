@@ -33,6 +33,7 @@
 
 - [GetX: Obx vs GetBuilder](docs/getx-obx-vs-getbuilder.md) — when each one rebuilds, with a controller example
 - [Firebase Auth + Firestore](docs/firebase-auth-firestore.md) — auth-state routing, error-code handling, typed reads, security-rules basics
+- [Push notifications with FCM](docs/fcm-push-notifications.md) — foreground/background/terminated handling, token lifecycle, debugging checklist
 
 ## Dart practice
 
