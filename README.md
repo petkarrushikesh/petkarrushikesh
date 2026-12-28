@@ -35,6 +35,7 @@
 - [Firebase Auth + Firestore](docs/firebase-auth-firestore.md) — auth-state routing, error-code handling, typed reads, security-rules basics
 - [Push notifications with FCM](docs/fcm-push-notifications.md) — foreground/background/terminated handling, token lifecycle, debugging checklist
 - [Razorpay integration](docs/razorpay-integration.md) — backend order creation, signature verification, webhooks, failure handling
+- [Offline-first: local storage + sync recovery](docs/offline-first-sync.md) — outbox queue, idempotency keys, backoff retries, conflict handling
 
 ## Dart practice
 
