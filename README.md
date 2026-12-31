@@ -43,5 +43,6 @@
 - [REST API model + error handling](examples/dart/rest_api_example.dart) — typed fromJson/toJson model, HTTP/parse/network failures, self-checks
 - [Two sum with a hash map](examples/dart/two_sum.dart) — O(n) complement lookup vs O(n^2) brute force, duplicate/negative/no-pair cases, self-checks
 - [Valid parentheses with a stack](examples/dart/valid_parentheses.dart) — O(n) LIFO matching, nested/crossed/unclosed cases, self-checks
+- [Binary search](examples/dart/binary_search.dart) — O(log n) halving on sorted data, overflow-safe midpoint, edge cases, self-checks
 
 I'm always open to collaborations and new opportunities. Feel free to reach out!
