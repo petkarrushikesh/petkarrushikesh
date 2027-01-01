@@ -36,6 +36,7 @@
 - [Push notifications with FCM](docs/fcm-push-notifications.md) — foreground/background/terminated handling, token lifecycle, debugging checklist
 - [Razorpay integration](docs/razorpay-integration.md) — backend order creation, signature verification, webhooks, failure handling
 - [Offline-first: local storage + sync recovery](docs/offline-first-sync.md) — outbox queue, idempotency keys, backoff retries, conflict handling
+- [Loading, empty and error states](docs/loading-empty-error-states.md) — four-state rendering with GetX, retry handling, refresh vs first load
 
 ## Dart practice
 
